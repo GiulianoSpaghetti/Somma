@@ -7,4 +7,4 @@ Mentre la microsoft usa la tryparse, io uso catturare tutte e tre le eccezioni c
 - IllegalArgumentException: se la stringa non è un numero
 - NumberFormatExcrption: se il numero fornito non rientra nell'insieme dato.
 
-- In oltre è internazionalizzato.
+In oltre è internazionalizzato.
